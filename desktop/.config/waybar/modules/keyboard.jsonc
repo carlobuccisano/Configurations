@@ -1,0 +1,17 @@
+{
+    "keyboard-state": {
+		"numlock": false,
+		"capslock": true,
+		"scrolllock": false,
+		"format": "{name} {icon}",
+		"format-icons": {
+			"locked": "",
+			"unlocked": ""
+		}
+	},
+
+	"sway/language": {
+        "format": "{flag} {variant}",
+        "on-click": "swaymsg input type:keyboard xkb_switch_layout next"
+    }
+}

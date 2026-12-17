@@ -1,0 +1,30 @@
+/* Overrides for the packaged theme at /etc/xdg/swaync/style.css, which already
+ * ships this dark palette and exposes its sizes as CSS custom properties.
+ * Only genuine deviations from it belong here.
+ *
+ * Sizes are expressed in rem so they track the GTK font setting. */
+
+:root {
+  --font-size-body: 2rem;
+  --font-size-summary: 2.2rem;
+  --notification-icon-size: 8.8rem;
+}
+
+* {
+  font-family: sans-serif;
+}
+
+/* Tabular oldstyle figures, so digits in the summary and body line up */
+.notification-content .summary,
+.notification-content .body {
+  font-feature-settings: "tnum", "onum";
+}
+
+.widget-title, .widget-title > label, .widget-title > button,
+.widget-title > button label {
+	font-size: 2rem; 
+}
+
+.widget-dnd, .widget-dnd > label {
+	font-size: 2rem;
+}

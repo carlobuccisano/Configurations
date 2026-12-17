@@ -1,0 +1,9 @@
+#wireplumber {
+    background-color: @warning;
+    color: @fg-inverted;
+}
+
+#wireplumber.muted {
+    background-color: @muted;
+    color: @muted-fg;
+}

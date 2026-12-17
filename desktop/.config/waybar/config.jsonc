@@ -1,0 +1,43 @@
+{
+    "layer": "top",
+	"height": 50,
+    "margin": "5 20 20 20",
+    "spacing": 10, // Gaps between modules (4px)
+    "ipc": true,
+	"fixed-center": false, // Move around center if needed
+
+    "include": [
+        "./modules/audio.jsonc",
+        "./modules/battery.jsonc",
+        "./modules/clock_tray.jsonc",
+        "./modules/custom.jsonc",
+        "./modules/keyboard.jsonc",
+        "./modules/network.jsonc",
+        "./modules/stats.jsonc",
+        "./modules/sway.jsonc"
+    ],
+
+    "modules-left": [
+        "sway/workspaces",
+        "sway/mode",
+    ],
+
+    "modules-center": [
+        "sway/window"
+    ],
+
+    "modules-right": [
+        "custom/clipboard",
+        "wireplumber",
+        "network",
+        "cpu",
+		"temperature",
+		"memory",
+		"gamemode",
+		"keyboard-state",
+        "custom/ddc_brightness",
+		"clock",
+        "custom/notification",
+        "tray"
+    ]
+}

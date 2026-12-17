@@ -1,0 +1,8 @@
+#bluetooth.on {
+	background-color: #66004d;
+}
+
+#bluetooth.off {
+	background-color: @muted;
+	color: black;
+}

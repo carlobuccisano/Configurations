@@ -1,0 +1,75 @@
+/* No font-size is set anywhere in this config on purpose: the bar then follows
+ * the GTK font setting, which monitor_config.sh switches between the monitor
+ * profiles. */
+* {
+    /* `otf-font-awesome` is required to be installed for icons */
+    font-family: "Adwaita Sans";
+	font-size: 1.2rem;
+}
+
+window#waybar {
+    background-color: transparent;
+    color: @fg;
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+/* No window present means no title in central waybar */
+window#waybar.empty .modules-center {
+	background: transparent;
+	box-shadow: none;
+	text-shadow: none;
+	border: none;
+	margin: 0;
+	padding: 0;
+}
+
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background-color: @bar-bg;
+    padding: 5 20px; /* Gives the edge modules some breathing room inside the pill */
+}
+
+/* The groups render as pills and the modules inside repeat the radius, so their
+   own backgrounds follow the same shape. */
+.modules-left,
+.modules-center,
+.modules-right,
+button,
+#clock,
+#wireplumber,
+#language,
+#network,
+#bluetooth,
+#cpu,
+#custom-ddc_brightness,
+#temperature,
+#memory,
+#gamemode,
+#keyboard-state,
+#tray {
+    border-radius: 10px;
+}
+
+/* #language sets its own, narrower padding in keyboard.css */
+#clock,
+#wireplumber,
+#network,
+#bluetooth,
+#cpu,
+#custom-ddc_brightness,
+#temperature,
+#memory,
+#gamemode,
+#keyboard-state,
+#tray {
+    padding: 0 20px;
+}
+
+/* If workspaces is the leftmost module, omit left margin */
+.modules-left {
+	padding: 5px 0;
+}
+

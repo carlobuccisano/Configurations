@@ -1,0 +1,35 @@
+{
+    "cpu": {
+		"interval": 10,
+		"max-length": 10,
+        "format": "{usage}% ",
+        "tooltip": false
+    },
+    "memory": {
+		"interval": 30,
+        "format": "{}% "
+    },
+    "temperature": {
+        "critical-threshold": 80,
+        "format": "{temperatureC}°C {icon}",
+        "format-icons": [
+            "",
+            "",
+            ""
+        ]
+    },
+    "backlight": {
+        "format": "{percent}% {icon}",
+        "format-icons": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    }
+}
