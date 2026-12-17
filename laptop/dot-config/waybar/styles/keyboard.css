@@ -1,0 +1,12 @@
+#language {
+    /* This forces Waybar to look at the emoji font FIRST for the language text */
+    font-family: "Noto Color Emoji", sans-serif;
+    background: @language-bg;
+    color: @language-fg;
+    padding: 0 5px;
+    margin: 0 5px;
+    /* Reserve room for the flag and variant: when the bar runs out of width at
+     * larger font sizes, GTK otherwise shrinks this module to nothing rather
+     * than truncating the long network SSID. In em so it holds at any size. */
+    min-width: 5em;
+}

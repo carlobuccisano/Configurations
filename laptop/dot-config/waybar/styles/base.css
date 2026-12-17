@@ -1,0 +1,70 @@
+/* No font-size is set anywhere in this config on purpose: the bar then follows
+ * the GTK font setting, which monitor_config.sh switches between the monitor
+ * profiles. */
+* {
+    /* `otf-font-awesome` is required to be installed for icons */
+    font-family: sans-serif;
+}
+
+window#waybar {
+    background-color: transparent;
+    color: @fg;
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background-color: @bar-bg;
+    padding: 0 10px; /* Gives the edge modules some breathing room inside the pill */
+}
+
+window#waybar.empty .modules-center {
+    background-color: transparent;
+    padding: 0;
+}
+
+/* The groups render as pills and the modules inside repeat the radius, so their
+   own backgrounds follow the same shape. */
+.modules-left,
+.modules-center,
+.modules-right,
+button,
+#backlight,
+#battery,
+#clock,
+#language,
+#mode,
+#network,
+#pulseaudio,
+#scratchpad,
+#tray {
+    border-radius: 15px;
+}
+
+/* #language sets its own, narrower padding in keyboard.css */
+#backlight,
+#battery,
+#clock,
+#mode,
+#network,
+#pulseaudio,
+#scratchpad,
+#tray {
+    padding: 0 10px;
+}
+
+/* If workspaces is the leftmost module, omit left margin */
+.modules-left > widget:first-child > #workspaces {
+    margin-left: 0;
+}
+
+/* If workspaces is the rightmost module, omit right margin */
+.modules-right > widget:last-child > #workspaces {
+    margin-right: 0;
+}

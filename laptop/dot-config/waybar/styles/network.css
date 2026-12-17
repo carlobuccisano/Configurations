@@ -1,0 +1,7 @@
+#network {
+    background-color: @info;
+}
+
+#network.disconnected {
+    background-color: @critical;
+}
